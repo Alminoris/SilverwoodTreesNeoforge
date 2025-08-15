@@ -56,7 +56,6 @@ public class SilverwoodTrees
 
     private void commonSetup(FMLCommonSetupEvent event)
     {
-        // Some common setup code
         LOGGER.info("HELLO FROM COMMON SETUP");
 
         if (Config.LOG_DIRT_BLOCK.getAsBoolean()) {
